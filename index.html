@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>김규태 Oscar 포트폴리오</title>
-<meta name="claude:search" content="김규태(Oscar)의 한 페이지 포트폴리오 사이트. AI·AX 전문가이자 개발자, 강사로서 하는 일, 직접 만든 기업용 자동화 시스템과 웹서비스, 강의·교육 이력, 경력, 문의처를 차례로 보여준다. 검은 바탕의 모눈과 주황 포인트, 포스터처럼 큰 글자를 쓴 개인 소개 랜딩 페이지다.">
+<title>김규태 포트폴리오</title>
+<meta name="claude:search" content="김규태의 한 페이지 포트폴리오 사이트. AI·AX 전문가이자 개발자, 강사로서 하는 일, 직접 만든 기업용 자동화 시스템과 웹서비스, 강의·교육 이력, 경력, 문의처를 차례로 보여준다. 검은 바탕의 모눈과 주황 포인트, 포스터처럼 큰 글자를 쓴 개인 소개 랜딩 페이지다.">
 <link rel="artifact-thumbnail" href="og.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="AI 업무 자동화를 직접 만들고 교육합니다. 기업용 자동화 시스템 구축, 웹서비스 개발, AI·노코드 강의.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="김규태 Oscar | AI · AX 전문가 · 개발자 · 강사">
+<meta property="og:title" content="김규태 | AI · AX 전문가 · 개발자 · 강사">
 <meta property="og:description" content="AI 업무 자동화를 직접 만들고 교육합니다. 기업용 자동화 시스템 구축, 웹서비스 개발, AI·노코드 강의.">
 <meta property="og:url" content="https://starlike2you.github.io/portfolio/">
 <meta property="og:image" content="https://starlike2you.github.io/portfolio/og.png">
@@ -55,7 +55,7 @@ p { margin: 0; }
 
 /* 내비 */
 .nav { position: absolute; top: 0; left: 0; right: 0; z-index: 5; color: var(--chalk); }
-.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.nav .wrap { display: flex; align-items: center; justify-content: flex-end; gap: 16px; min-height: 72px; }
 .nav .name { font-weight: 800; font-size: 19px; text-decoration: none; letter-spacing: -0.02em; }
 .nav ul { display: flex; align-items: center; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: 15px; font-weight: 600; }
 .nav ul a { text-decoration: none; opacity: .8; }
@@ -193,6 +193,8 @@ h2 { font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1.12; let
 .links { list-style: none; margin: 64px 0 0; padding: 26px 0 0; border-top: 1px solid rgba(255,255,255,.25); display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; font-weight: 600; }
 .links a { text-underline-offset: 4px; }
 .links .who { margin-left: auto; opacity: .65; font-weight: 500; }
+.contact .tel { display: block; width: fit-content; margin-top: 14px; }
+.contact .who { margin: 64px 0 0; padding: 26px 0 0; border-top: 1px solid rgba(255,255,255,.25); font-size: 15px; font-weight: 500; opacity: .65; }
 
 @media (max-width: 900px) {
   section { padding: 76px 0; }
@@ -223,7 +225,6 @@ h2 { font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1.12; let
 
 <header class="nav">
   <div class="wrap">
-    <a class="name" href="#top">김규태 Oscar</a>
     <ul>
       <li><a href="#projects">만든 것</a></li>
       <li><a href="#teaching">강의</a></li>
@@ -236,7 +237,6 @@ h2 { font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1.12; let
 <main id="top">
 
   <div class="hero">
-    <div class="ghost" aria-hidden="true">OSCAR KIM</div>
     <div class="wrap">
       <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="김규태 캐릭터">
         <defs><clipPath id="av"><circle cx="200" cy="200" r="190"/></clipPath></defs>
@@ -445,13 +445,8 @@ h2 { font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1.12; let
       <h2>구축 · 개발 · 강의 문의</h2>
       <p>자동화하고 싶은 업무나 필요한 교육을 알려주세요.</p>
       <a class="mail" href="mailto:libera.ceo.kor@gmail.com">libera.ceo.kor@gmail.com</a>
-      <ul class="links">
-        <li><a href="https://www.instagram.com/kim_gyu_tae_/">Instagram</a></li>
-        <li><a href="https://disquiet.io/@starlike2you">Disquiet</a></li>
-        <li><a href="https://blog.naver.com/jasuseong_ga">Blog</a></li>
-        <li><a href="https://mountainous-math-faf.notion.site/Oscar-7f062384fab3476ebc3b5ebf7c87fde1">상세 이력 (Notion)</a></li>
-        <li class="who">김규태 Oscar · AI · AX 전문가 · 개발자 · 강사</li>
-      </ul>
+      <a class="mail tel" href="tel:+821064908602">010-6490-8602</a>
+      <p class="who">김규태 · AI · AX 전문가 · 개발자 · 강사</p>
     </div>
   </section>
 
