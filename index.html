@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김규태 Oscar 포트폴리오</title>
+<meta name="claude:search" content="김규태(Oscar)의 한 페이지 포트폴리오 사이트. AI·AX 전문가이자 개발자, 강사로서 하는 일, 직접 만든 기업용 자동화 시스템과 웹서비스, 강의·교육 이력, 경력, 문의처를 차례로 보여준다. 검은 바탕의 모눈과 주황 포인트, 포스터처럼 큰 글자를 쓴 개인 소개 랜딩 페이지다.">
+<link rel="artifact-thumbnail" href="og.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="AI 업무 자동화를 직접 만들고 교육합니다. 기업용 자동화 시스템 구축, 웹서비스 개발, AI·노코드 강의.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김규태 Oscar | AI · AX 전문가 · 개발자 · 강사">
+<meta property="og:description" content="AI 업무 자동화를 직접 만들고 교육합니다. 기업용 자동화 시스템 구축, 웹서비스 개발, AI·노코드 강의.">
+<meta property="og:url" content="https://starlike2you.github.io/portfolio/">
+<meta property="og:image" content="https://starlike2you.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://starlike2you.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1411">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* 레이아웃: 설계도. 검은 모눈 위 포스터 글자 히어로 → 주황 숫자 띠 → 흰 종이 위 기록 → 검은 판 위 큰 번호의 프로젝트 → 다시 모눈에서 문의. 단일 테마. */
+:root {
+  --pitch: #cf3a08;
+  --accent: #ff4f1a;
+  --paper: #f5f4ee;
+  --ink: #0d1411;
+  --muted: #5c6a62;
+  --line: #d6d8cf;
+  --chalk: #ffffff;
+  --card: #ff4f1a;
+  --font-body: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-poster: "Anton", "Impact", "Arial Narrow", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 17px; line-height: 1.7;
+  word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--card); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; letter-spacing: -0.03em; }
+p { margin: 0; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+
+/* 내비 */
+.nav { position: absolute; top: 0; left: 0; right: 0; z-index: 5; color: var(--chalk); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.nav .name { font-weight: 800; font-size: 19px; text-decoration: none; letter-spacing: -0.02em; }
+.nav ul { display: flex; align-items: center; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: 15px; font-weight: 600; }
+.nav ul a { text-decoration: none; opacity: .8; }
+.nav ul a:hover { opacity: 1; }
+.nav .cta { opacity: 1; background: var(--card); color: var(--ink); padding: 9px 18px; border-radius: 999px; font-weight: 700; }
+@media (max-width: 700px) { .nav ul li:not(.keep) { display: none; } }
+
+/* 히어로: 잔디 */
+.hero {
+  position: relative; overflow: hidden; color: var(--chalk);
+  background:
+    radial-gradient(60% 70% at 88% 8%, rgba(255,79,26,.28), transparent 70%),
+    linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 64px 64px,
+    var(--ink);
+}
+.hero .ghost { position: absolute; left: -0.03em; right: 0; bottom: -0.2em; font-family: var(--font-poster); font-size: 25.5vw; line-height: 1; white-space: nowrap; color: transparent; -webkit-text-stroke: 2px rgba(255,255,255,.16); pointer-events: none; user-select: none; }
+.hero .wrap { position: relative; z-index: 1; padding-top: 150px; padding-bottom: clamp(120px, 19vw, 280px); }
+.kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 13.5px; font-weight: 600; text-transform: uppercase; }
+.kicker::before { content: ""; width: 10px; height: 10px; background: var(--card); }
+h1 { margin-top: 26px; font-weight: 900; font-size: clamp(44px, 8.4vw, 112px); line-height: 1.04; letter-spacing: -0.045em; }
+h1 span { display: block; }
+h1 em { font-style: normal; color: var(--card); }
+.lead { margin-top: 34px; max-width: 30em; font-size: clamp(18px, 1.7vw, 21px); line-height: 1.65; color: rgba(255,255,255,.86); }
+.lead b { color: var(--chalk); font-weight: 700; }
+.avatar { position: absolute; right: 28px; bottom: clamp(120px, 19vw, 280px); width: clamp(220px, 26vw, 320px); height: auto; display: block; }
+.avatar .blink { transform-origin: 200px 188px; animation: blink 5s infinite; }
+@keyframes blink { 0%, 46%, 50%, 100% { transform: scaleY(1); } 48% { transform: scaleY(.1); } }
+@media (prefers-reduced-motion: reduce) { .avatar .blink { animation: none; } }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 54px; padding: 0 28px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; border: 2px solid rgba(255,255,255,.55); transition: transform .15s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn.primary { background: var(--card); border-color: var(--card); color: var(--ink); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+h1 span { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+h1 span:nth-child(2) { animation-delay: .08s; }
+h1 span:nth-child(3) { animation-delay: .16s; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } h1 span { animation: none; } .btn { transition: none; } .btn:hover { transform: none; } }
+
+/* 전광판 */
+.board { background: var(--accent); color: var(--ink); }
+.board { padding: 0 0 26px; overflow: hidden; }
+.totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 22px; border-bottom: 1px solid rgba(0,0,0,.22); }
+.cell { padding: 34px 24px 30px 0; }
+.cell + .cell { padding-left: 28px; border-left: 1px solid rgba(0,0,0,.22); }
+.cell .n { font-family: var(--font-poster); font-size: clamp(48px, 7vw, 92px); line-height: 1; color: var(--ink); letter-spacing: 0.01em; }
+.cell .n small { font-family: var(--font-body); font-size: .32em; font-weight: 800; margin-left: 6px; letter-spacing: 0; }
+.cell .l { margin-top: 12px; font-size: 15.5px; line-height: 1.4; font-weight: 700; color: rgba(0,0,0,.8); }
+.board-label { max-width: 1160px; margin: 0 auto 12px; padding: 0 28px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; color: rgba(0,0,0,.7); }
+.marquee { display: flex; width: max-content; animation: slide 38s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+.marquee ul { display: flex; flex: none; list-style: none; margin: 0; padding: 0; }
+.marquee li { display: flex; align-items: center; font-size: clamp(24px, 3.2vw, 40px); font-weight: 900; letter-spacing: -0.04em; white-space: nowrap; padding-right: 28px; }
+.marquee li::after { content: ""; width: 10px; height: 10px; background: var(--ink); margin-left: 28px; }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; flex-wrap: wrap; width: auto; padding: 0 28px; } .marquee ul[aria-hidden] { display: none; } .marquee ul { flex-wrap: wrap; } }
+
+/* 섹션 공통 */
+section { padding: 112px 0; }
+.head { margin-bottom: 56px; max-width: 880px; }
+.tag { font-size: 13.5px; font-weight: 600; text-transform: uppercase; color: var(--pitch); margin-bottom: 18px; }
+h2 { font-weight: 900; font-size: clamp(32px, 5vw, 60px); line-height: 1.12; letter-spacing: -0.04em; }
+
+/* 하는 일 */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.step { background: #fff; border-radius: 20px; padding: 32px 30px 34px; border: 1px solid var(--line); }
+.step:nth-child(2) { background: var(--ink); color: var(--chalk); border-color: var(--ink); }
+.step .no { font-size: 14px; font-weight: 600; color: var(--pitch); }
+.step:nth-child(2) .no { color: var(--card); }
+.step h3 { font-size: 28px; font-weight: 800; margin: 44px 0 12px; }
+.step p { font-size: 16.5px; color: var(--muted); }
+.step:nth-child(2) p { color: rgba(255,255,255,.84); }
+
+/* 만든 것 */
+.dark { background: var(--ink); color: var(--chalk); }
+.dark .tag { color: var(--card); }
+.sub { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 2px solid currentColor; font-size: 14px; font-weight: 600; text-transform: uppercase; }
+.sub + .rows { margin-bottom: 84px; }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr) 230px; gap: 32px; padding: 40px 0; border-bottom: 1px solid rgba(255,255,255,.16); align-items: start; }
+.row .idx { font-family: var(--font-poster); font-size: 92px; line-height: .9; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.5); }
+.row:hover .idx { color: var(--card); -webkit-text-stroke-color: var(--card); }
+.row h3 { font-size: clamp(24px, 2.8vw, 34px); font-weight: 800; line-height: 1.25; }
+.row p { margin-top: 14px; font-size: 17px; color: rgba(255,255,255,.76); max-width: 36em; }
+.row .meta { font-size: 13.5px; line-height: 1.9; color: rgba(255,255,255,.66); text-align: right; }
+.row .meta b { display: inline-block; background: var(--card); color: var(--ink); padding: 1px 10px; border-radius: 4px; font-weight: 600; margin-bottom: 8px; }
+.plays { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.plays li { background: rgba(255,255,255,.07); border-radius: 14px; padding: 18px; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.76); }
+.plays b { display: block; color: var(--chalk); font-size: 16.5px; margin-bottom: 4px; }
+.pipe { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 0; align-items: stretch; }
+.pipe li { position: relative; display: flex; align-items: center; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 10px; padding: 10px 16px; margin-right: 34px; font-size: 14.5px; font-weight: 600; line-height: 1.4; }
+.pipe li::after { content: "→"; position: absolute; right: -25px; top: 50%; transform: translateY(-50%); color: var(--card); font-weight: 700; }
+.pipe li:last-child { margin-right: 0; background: var(--card); border-color: var(--card); color: var(--ink); }
+.pipe li:last-child::after { content: none; }
+.svc { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.svc li { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 18px 20px; }
+.svc .kind { font-family: var(--font-mono); font-size: 12px; color: var(--card); text-transform: uppercase; }
+.svc b { display: block; margin: 6px 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
+.svc b a { text-decoration: none; }
+.svc b a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.svc p { margin: 0; font-size: 14.5px; line-height: 1.6; color: rgba(255,255,255,.72); }
+.chips { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 6px 16px; font-size: 15.5px; font-weight: 600; }
+.stack { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; font-size: 14px; }
+.stack span { color: rgba(255,255,255,.6); margin-right: 6px; text-transform: uppercase; }
+.stack i { font-style: normal; background: rgba(255,255,255,.1); padding: 6px 14px; border-radius: 8px; }
+
+/* 강의 */
+.feature { position: relative; overflow: hidden; background: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 64px 64px, linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 64px 64px, var(--ink); color: var(--chalk); border-radius: 28px; padding: clamp(28px, 5vw, 60px); }
+.feature .when { font-size: 14px; font-weight: 600; color: var(--card); }
+.feature h3 { margin-top: 16px; font-size: clamp(28px, 4.2vw, 52px); font-weight: 900; line-height: 1.14; letter-spacing: -0.04em; max-width: 15em; }
+.feature .org { margin-top: 18px; font-size: 18px; color: rgba(255,255,255,.88); }
+.flow { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 44px; }
+.flow div { background: rgba(255,255,255,.08); border-radius: 14px; padding: 18px; }
+.flow .mono { font-size: 12.5px; color: var(--card); }
+.flow b { display: block; margin-top: 8px; font-size: 19px; }
+.flow span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.78); }
+.list { list-style: none; margin: 20px 0 0; padding: 0; }
+.list li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--line); }
+.list .when { font-size: 14px; font-weight: 600; color: var(--pitch); padding-top: 6px; }
+.list b { font-size: 23px; font-weight: 800; letter-spacing: -0.03em; }
+.list p { margin-top: 6px; color: var(--muted); max-width: 38em; }
+
+/* 문의 */
+.contact { position: relative; overflow: hidden; color: var(--chalk); padding: 128px 0 72px;
+  background:
+    radial-gradient(60% 70% at 10% 100%, rgba(255,79,26,.3), transparent 70%),
+    linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px) 0 0 / 64px 64px,
+    var(--ink); }
+.contact .wrap { position: relative; z-index: 1; }
+.contact .tag { color: var(--card); }
+.contact h2 { font-size: clamp(38px, 7vw, 92px); max-width: 11em; }
+.contact p { margin-top: 26px; max-width: 30em; font-size: 19px; color: rgba(255,255,255,.86); }
+.contact .mail { display: inline-block; margin-top: 40px; font-size: clamp(20px, 3.4vw, 40px); font-weight: 800; letter-spacing: -0.03em; color: var(--card); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.links { list-style: none; margin: 64px 0 0; padding: 26px 0 0; border-top: 1px solid rgba(255,255,255,.25); display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; font-weight: 600; }
+.links a { text-underline-offset: 4px; }
+.links .who { margin-left: auto; opacity: .65; font-weight: 500; }
+
+@media (max-width: 900px) {
+  section { padding: 76px 0; }
+  .head { margin-bottom: 40px; }
+  .hero .wrap { padding-top: 104px; }
+  .avatar { position: static; width: 104px; margin-bottom: 22px; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .step h3 { margin-top: 24px; }
+  .row { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 32px 0; }
+  .row .idx { font-size: 60px; }
+  .row .meta { text-align: left; }
+  .plays, .svc { grid-template-columns: minmax(0, 1fr); }
+  .cell { padding: 24px 10px 22px 0; }
+  .cell + .cell { padding-left: 14px; }
+  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .list li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .links .who { margin-left: 0; width: 100%; }
+}
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  .wrap { padding: 0 20px; }
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .btn { width: 100%; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="#top">김규태 Oscar</a>
+    <ul>
+      <li><a href="#projects">만든 것</a></li>
+      <li><a href="#teaching">강의</a></li>
+      <li><a href="#path">경력</a></li>
+      <li class="keep"><a class="cta" href="#contact">문의하기</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="ghost" aria-hidden="true">OSCAR KIM</div>
+    <div class="wrap">
+      <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="김규태 캐릭터">
+        <defs><clipPath id="av"><circle cx="200" cy="200" r="190"/></clipPath></defs>
+        <circle cx="200" cy="200" r="190" fill="#ff4f1a"/>
+        <g clip-path="url(#av)" stroke="#0d1411" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M62 410 C62 316 124 286 200 286 C276 286 338 316 338 410 Z" fill="#0d1411"/>
+          <path d="M150 296 Q200 338 250 296" fill="none" stroke="#f5f4ee" stroke-width="6"/>
+          <path d="M186 330 v44 M214 330 v44" stroke="#f5f4ee" stroke-width="5"/>
+          <rect x="174" y="240" width="52" height="60" fill="#f5f4ee"/>
+          <circle cx="128" cy="192" r="13" fill="#f5f4ee"/>
+          <circle cx="272" cy="192" r="13" fill="#f5f4ee"/>
+          <ellipse cx="200" cy="186" rx="72" ry="82" fill="#f5f4ee"/>
+          <path d="M127 180 C116 112 162 84 206 90 C256 86 288 122 273 182 C264 152 246 136 214 132 C180 128 150 142 127 180 Z" fill="#0d1411"/>
+          <g class="blink"><circle cx="170" cy="188" r="4.5" fill="#0d1411"/><circle cx="230" cy="188" r="4.5" fill="#0d1411"/></g>
+          <rect x="146" y="171" width="46" height="34" rx="13" fill="none" stroke-width="6"/>
+          <rect x="208" y="171" width="46" height="34" rx="13" fill="none" stroke-width="6"/>
+          <path d="M192 186 h16" stroke-width="6"/>
+          <path d="M178 230 Q200 248 222 230" fill="none" stroke-width="6"/>
+        </g>
+      </svg>
+      <p class="kicker mono">AI · AX 전문가 / 개발자 / 강사</p>
+      <h1><span>AI 업무 자동화를</span><span>직접 만들고</span><span><em>교육합니다.</em></span></h1>
+      <p class="lead">노코드 개발자로 웹서비스 6개를 만들었습니다. 지금은 <b>기업 업무 자동화 구축과 AI 교육</b>을 합니다.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">구축·강의 문의 →</a>
+        <a class="btn" href="#projects">만든 것 보기</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="board" aria-label="강의와 개발로 참여한 기관과 서비스">
+    <div class="wrap totals">
+      <div class="cell"><div class="n">21<small>건</small></div><div class="l">누적 프로젝트</div></div>
+      <div class="cell"><div class="n">20<small>곳</small></div><div class="l">협업 기업·기관</div></div>
+      <div class="cell"><div class="n">15<small>건</small></div><div class="l">시스템·서비스 개발</div></div>
+    </div>
+    <p class="board-label mono">강의 · 개발로 참여한 기관과 서비스</p>
+    <div class="marquee"><ul><li>K-뉴딜 아카데미</li><li>고용노동부</li><li>대한상공회의소</li><li>CJ올리브네트웍스</li><li>프라이머 모두의 창업</li><li>경기벤처창업센터</li><li>마음알지</li><li>철거의 기준</li><li>Weeks52</li><li>홈핑</li><li>개나바다</li><li>베스트슬립</li></ul><ul aria-hidden="true"><li>K-뉴딜 아카데미</li><li>고용노동부</li><li>대한상공회의소</li><li>CJ올리브네트웍스</li><li>프라이머 모두의 창업</li><li>경기벤처창업센터</li><li>마음알지</li><li>철거의 기준</li><li>Weeks52</li><li>홈핑</li><li>개나바다</li><li>베스트슬립</li></ul></div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag mono">하는 일</p>
+        <h2>진단부터 개발, 교육까지 합니다.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="no mono">STEP 01</div>
+          <h3>진단·설계</h3>
+          <p>업무 흐름을 보고 무엇부터 자동화할지 정합니다.</p>
+        </div>
+        <div class="step">
+          <div class="no mono">STEP 02</div>
+          <h3>개발·구축</h3>
+          <p>Claude Code, MCP, AI 에이전트, 노코드로 시스템을 개발합니다.</p>
+        </div>
+        <div class="step">
+          <div class="no mono">STEP 03</div>
+          <h3>교육·인수인계</h3>
+          <p>담당자가 직접 운영하도록 교육하고 매뉴얼을 전달합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="dark">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag mono">직접 만든 것</p>
+        <h2>기업용 자동화 시스템과 웹서비스</h2>
+      </div>
+
+      <div class="sub mono"><span>기업용 AI · 자동화</span><span>2026</span></div>
+      <div class="rows">
+        <article class="row">
+          <div class="idx">01</div>
+          <div>
+            <h3>물류 운송 주선 기업 AX 진단·설계</h3>
+            <p>월 1만 건 규모의 접수·배차 업무를 분석했습니다. 단가 조회, 추가 운임 관리, 월 마감이 엑셀과 담당자 경험에 의존하고 있어 단계별 도입안과 측정 지표를 설계했습니다.</p>
+            <ol class="plays">
+              <li><b>내부 단가 검색 도구</b>출발지·도착지·차종을 넣으면 단가 후보를 바로 보여줍니다.</li>
+              <li><b>이상 운임 마감 통제</b>기준 단가와 차이 나는 건을 매일 자동으로 찾고 사유와 고객 확인 여부를 남깁니다.</li>
+              <li><b>경영 대시보드</b>거래처·차종·직원별 실적과 증감 원인을 한 화면에서 봅니다.</li>
+            </ol>
+          </div>
+          <div class="meta mono"><b>진단·설계</b><br>물류 운송 주선 기업</div>
+        </article>
+        <article class="row">
+          <div class="idx">02</div>
+          <div>
+            <h3>광고 소재 기획 자동화 시스템</h3>
+            <p>광고 성과 데이터와 레퍼런스를 결합해 소재 기획서를 만드는 Claude·MCP 기반 시스템을 구축하고, 담당자 교육과 인수인계까지 마쳤습니다.</p>
+            <ol class="pipe"><li>광고 성과 데이터</li><li>레퍼런스 수집</li><li>Claude · MCP 분석</li><li>소재 기획서</li></ol>
+          </div>
+          <div class="meta mono"><b>구축 + 교육</b><br>뷰티 브랜드 운영사</div>
+        </article>
+        <article class="row">
+          <div class="idx">03</div>
+          <div>
+            <h3>Meta 광고 운영 시스템</h3>
+            <p>적은 예산으로 여러 소구점을 먼저 시험하고, 데이터를 보고 예산을 늘리는 운영 흐름을 설계하고 실행했습니다. 브랜드가 직접 운영하도록 교육했습니다.</p>
+            <ol class="pipe"><li>소액 소구점 테스트</li><li>데이터로 판정</li><li>성과 좋은 소재 증액</li><li>브랜드 직접 운영</li></ol>
+          </div>
+          <div class="meta mono"><b>설계 + 운영</b><br>뷰티 · 앱 브랜드</div>
+        </article>
+        <article class="row">
+          <div class="idx">04</div>
+          <div>
+            <h3>AI 콘텐츠 자동 운영</h3>
+            <p>기획, 제작, 예약 발행을 자동화한 SNS 채널을 운영합니다.</p>
+            <ol class="pipe"><li>기획</li><li>제작</li><li>예약 발행</li></ol>
+          </div>
+          <div class="meta mono"><b>자체 프로젝트</b><br>SNS 채널</div>
+        </article>
+      </div>
+
+      <div class="sub mono"><span>웹서비스 · MVP 개발</span><span>2022–2026</span></div>
+      <div class="rows">
+        <article class="row">
+          <div class="idx">05</div>
+          <div>
+            <h3>웹서비스 6개 개발</h3>
+            <p>Bubble로 개발한 서비스입니다. 이름을 누르면 개발 사례로 이동합니다.</p>
+            <ul class="svc">
+              <li><span class="kind">헬스케어 · 앱</span><b><a href="https://litmers.com/portfolio/마음알지-심리-진단-플랫폼-검사-결과-제공">마음알지 ↗</a></b><p>아동 발달·심리 검사 플랫폼. 검사와 설문, 자동 점수 산출, 결과 리포트 시각화, 인앱결제.</p></li>
+              <li><span class="kind">생활 서비스 · 앱</span><b><a href="https://litmers.com/portfolio/철거의-기준-철거-매칭-플랫폼-앱">철거의 기준 ↗</a></b><p>철거 업체 매칭 플랫폼. 주소 기반 업체 추천, 예상 견적 계산기, 권한 분리 어드민.</p></li>
+              <li><span class="kind">교육 · 플랫폼</span><b><a href="https://litmers.com/portfolio/윅스52-오오칠팔구-온라인-학습지-플랫폼-기능-고도화">Weeks52 ↗</a></b><p>온라인 학습지 플랫폼 기능 고도화. 어드민 페이지, 미션 제출과 결과 관리.</p></li>
+              <li><span class="kind">숙박 · 플랫폼</span><b><a href="https://litmers.com/portfolio/홈핑-캠핑-숙박-업소-중개-플랫폼">홈핑 ↗</a></b><p>한달살기·단기임대 숙박 중개 플랫폼. 조건별 검색, 예약·결제, 어드민·에이전트 페이지.</p></li>
+              <li><span class="kind">커뮤니티 · 웹</span><b><a href="https://litmers.com/portfolio/개나바다-강아지-용품-중고거래-플랫폼">개나바다 ↗</a></b><p>강아지 용품 중고거래 플랫폼 MVP. 카테고리·지역 필터 검색, 실시간 채팅.</p></li>
+              <li><span class="kind">웹서비스</span><b>베스트슬립</b></li>
+            </ul>
+          </div>
+          <div class="meta mono"><b>개발</b><br>cigro · 2022–2024<br>노코드(Bubble) 개발자</div>
+        </article>
+        <article class="row">
+          <div class="idx">06</div>
+          <div>
+            <h3>창업팀 MVP 외주 개발</h3>
+            <p>창업팀의 MVP를 최소 기능으로 기획하고 개발했습니다.</p>
+          </div>
+          <div class="meta mono"><b>개발</b><br>NextGen · 2024–2026</div>
+        </article>
+      </div>
+
+      <p class="stack mono"><span>Stack</span><i>Claude Code</i><i>MCP</i><i>AI 에이전트</i><i>Bubble</i><i>데이터베이스·AI 연동</i></p>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag mono">강의 · 교육</p>
+        <h2>노코드 개발과 AI 활용을 교육합니다.</h2>
+      </div>
+
+      <article class="feature">
+        <p class="when mono">2026.11–12 · 7주 과정 · 광주 2기</p>
+        <h3>K-뉴딜 아카데미 L.L.M Academy AX 부트캠프 강사</h3>
+        <p class="org">고용노동부 · 대한상공회의소 · CJ올리브네트웍스 사업</p>
+        <div class="flow">
+          <div><span class="mono">PHASE 1</span><b>Local</b><span>지역 자료 리서치, 리뷰 분석, 고객 정의</span></div>
+          <div><span class="mono">PHASE 2</span><b>Lifestyle</b><span>고객 여정, 비즈니스 모델, MVP 제작과 피칭</span></div>
+          <div><span class="mono">PHASE 3</span><b>Modeling</b><span>AI 에이전트, 데이터베이스·AI 연동, 마케팅과 운영</span></div>
+          <div><span class="mono">FINAL</span><b>최종 발표</b><span>팀별 서비스 시연과 운영 결과 발표</span></div>
+        </div>
+      </article>
+
+      <ul class="list">
+        <li>
+          <span class="when mono">2026</span>
+          <div><b>뷰티 브랜드 운영사 대상 AX 교육</b><p>광고 소재 기획 자동화 시스템을 구축한 뒤 담당자 사용 교육과 인수인계를 진행했습니다.</p></div>
+        </li>
+        <li>
+          <span class="when mono">2024–2025</span>
+          <div><b>Bubble을 이용한 노코드 개발 클래스</b><p>1:1·단체 온라인 수업, 3기 운영. 수강생이 웹서비스와 MVP를 직접 제작했습니다.</p></div>
+        </li>
+        <li>
+          <span class="when mono">2024.07</span>
+          <div><b>3시간 만에 나만의 AI 서비스 만들기</b><p>경기벤처창업센터 오프라인 강의. 오전·오후반 마감.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="path" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag mono">경력</p>
+        <h2>노코드 개발에서 AI·AX까지</h2>
+      </div>
+      <ul class="list" style="border-top:2px solid var(--ink);margin-top:0">
+        <li><span class="when mono">2026</span><div><b>K-뉴딜 아카데미 AX 부트캠프 강사</b><p>고용노동부·대한상공회의소·CJ올리브네트웍스 사업, 광주 2기.</p></div></li>
+        <li><span class="when mono">2026</span><div><b>Libera 프로젝트 운영</b><p>기업 AX 구축과 마케팅 자동화. '모두의 창업' 선정, 프라이머 멘토링 참여.</p></div></li>
+        <li><span class="when mono">2024–2026</span><div><b>NextGen 외주 개발 · 노코드 클래스 운영</b><p>창업팀 MVP 개발과 Bubble 개발 교육.</p></div></li>
+        <li><span class="when mono">2022–2024</span><div><b>cigro 노코드(Bubble) 개발자</b><p>웹서비스 6개 개발.</p></div></li>
+        <li><span class="when mono">2022</span><div><b>멋쟁이사자처럼 스타트업 스쿨 수료</b></div></li>
+        <li><span class="when mono">2011–2019</span><div><b>유소년 축구 코치·감독</b></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="tag mono">문의</p>
+      <h2>구축 · 개발 · 강의 문의</h2>
+      <p>자동화하고 싶은 업무나 필요한 교육을 알려주세요.</p>
+      <a class="mail" href="mailto:libera.ceo.kor@gmail.com">libera.ceo.kor@gmail.com</a>
+      <ul class="links">
+        <li><a href="https://www.instagram.com/kim_gyu_tae_/">Instagram</a></li>
+        <li><a href="https://disquiet.io/@starlike2you">Disquiet</a></li>
+        <li><a href="https://blog.naver.com/jasuseong_ga">Blog</a></li>
+        <li><a href="https://mountainous-math-faf.notion.site/Oscar-7f062384fab3476ebc3b5ebf7c87fde1">상세 이력 (Notion)</a></li>
+        <li class="who">김규태 Oscar · AI · AX 전문가 · 개발자 · 강사</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>

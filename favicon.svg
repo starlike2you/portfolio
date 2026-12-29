@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><clipPath id="av"><circle cx="200" cy="200" r="190"/></clipPath></defs><circle cx="200" cy="200" r="190" fill="#ff4f1a"/>
+<g clip-path="url(#av)" stroke="#0d1411" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 410 C62 316 124 286 200 286 C276 286 338 316 338 410 Z" fill="#0d1411"/>
+<path d="M150 296 Q200 338 250 296" fill="none" stroke="#f5f4ee" stroke-width="6"/>
+<path d="M186 330 v44 M214 330 v44" stroke="#f5f4ee" stroke-width="5"/>
+<rect x="174" y="240" width="52" height="60" fill="#f5f4ee"/>
+<circle cx="128" cy="192" r="13" fill="#f5f4ee"/><circle cx="272" cy="192" r="13" fill="#f5f4ee"/>
+<ellipse cx="200" cy="186" rx="72" ry="82" fill="#f5f4ee"/>
+<path d="M127 180 C116 112 162 84 206 90 C256 86 288 122 273 182 C264 152 246 136 214 132 C180 128 150 142 127 180 Z" fill="#0d1411"/>
+<circle cx="170" cy="188" r="4.5" fill="#0d1411"/><circle cx="230" cy="188" r="4.5" fill="#0d1411"/>
+<rect x="146" y="171" width="46" height="34" rx="13" fill="none" stroke-width="6"/>
+<rect x="208" y="171" width="46" height="34" rx="13" fill="none" stroke-width="6"/>
+<path d="M192 186 h16" stroke-width="6"/>
+<path d="M178 230 Q200 248 222 230" fill="none" stroke-width="6"/></g></svg>
